@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabor Kis | Data Architect & Business Relationship Manager</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --text: #334155;
+            --border: #e2e8f0;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .resume-card {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        header {
+            background-color: var(--dark);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .tagline {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-bar {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--dark);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 1.1rem;
+        }
+
+        .company {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .date {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        ul {
+            margin-top: 10px;
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category strong {
+            display: block;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .badge {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            border: 1px solid #bfdbfe;
+        }
+
+        @media (max-width: 600px) {
+            .main-content { padding: 20px; }
+            header { padding: 30px 20px; }
+            .exp-header { flex-direction: column; }
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .resume-card { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-card">
+    <header>
+        <h1>GABOR KIS</h1>
+        <div class="tagline">Data Architect | Business Relationship Manager</div>
+        <div class="contact-bar">
+            <span>📍 Tampa, FL</span>
+            <span>📞 (813) 601-9216</span>
+            <span>✉️ mrgaborkis@gmail.com</span>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Results-oriented Data Architect with over 20 years of experience in database development, process automation, and financial data consolidation. Expert in bridging the gap between technical infrastructure and business requirements for large-scale enterprise environments.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="job-title">Database Architect BRM</span>
+                    <span class="date">Sep 2017 - Oct 2025</span>
+                </div>
+                <div class="company">Xerox Business Solutions Southeast</div>
+                <ul>
+                    <li>Architected enterprise data warehouses for corporate analytics and accounting compliance.</li>
+                    <li>Integrated financial month-end data across 9 regions and 41 subsidiaries.</li>
+                    <li>Developed automated workflows combining SNOW mainframe and marketing databases, contributing to significant revenue gains.</li>
+                    <li>Managed cloud-based database environments utilizing T-SQL, Python, and PowerShell.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="job-title">Senior Database Administrator / Developer</span>
+                    <span class="date">Feb 2010 - Sep 2017</span>
+                </div>
+                <div class="company">Global Imaging Systems, Xerox</div>
+                <ul>
+                    <li>Automated month-end close reporting for 33 companies to corporate headquarters.</li>
+                    <li>Provided BI insights by integrating disparate data from ERP and marketing systems.</li>
+                    <li>Led database integration projects for newly acquired companies to ensure production stability.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="job-title">Systems Analyst & Programmer</span>
+                    <span class="date">May 2000 - Nov 2008</span>
+                </div>
+                <div class="company">Verizon Services Operations</div>
+                <ul>
+                    <li>Developed and supported mission-critical payroll systems using SQL Server and PostgreSQL.</li>
+                    <li>Recipient of the Verizon Excellence award for technical innovation and forum leadership.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Core Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <strong>Databases & Platforms</strong>
+                    <div class="badge-container">
+                        <span class="badge">MS SQL Server</span>
+                        <span class="badge">Oracle</span>
+                        <span class="badge">PostgreSQL</span>
+                        <span class="badge">Snowflake</span>
+                        <span class="badge">Azure AVD</span>
+                        <span class="badge">Cloud SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <strong>Tools & Specializations</strong>
+                    <div class="badge-container">
+                        <span class="badge">SSIS</span>
+                        <span class="badge">T-SQL</span>
+                        <span class="badge">Hyperion FDMEE/HFM</span>
+                        <span class="badge">PowerShell</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">BI Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education & Certifications</h2>
+            <div class="experience-item">
+                <strong>Bachelor of Science in Technical Management</strong><br>
+                DeVry University
+            </div>
+            <div class="badge-container">
+                <span class="badge">Google Cloud Computing Foundations</span>
+                <span class="badge">Google Project Management</span>
+                <span class="badge">AlloyDB Certified</span>
+                <span class="badge">Bigtable & Spanner Certified</span>
+                <span class="badge">Hyperion Certified</span>
+            </div>
+        </section>
+    </div>
+</div>
+
+</body>
+</html>
